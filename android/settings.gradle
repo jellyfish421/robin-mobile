@@ -1,0 +1,20 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    // Keep this strict mode ON; do NOT declare repositories in build.gradle files
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.name = "robin-mobile-android"
+include ':app'
+include ':readwithrobin-speech-listener'
+project(':readwithrobin-speech-listener').projectDir = new File('../capacitor-plugins/speech-listener/android')

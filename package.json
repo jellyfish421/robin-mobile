@@ -1,0 +1,27 @@
+{
+  "name": "robin-mobile",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "sync": "cap sync android",
+    "open:android": "cap open android",
+    "run:android": "cap run android",
+    "build:android": "cap build android",
+    "build:plugin": "cd capacitor-plugins/speech-listener && npm run build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@capacitor/android": "^7.4.4",
+    "@capacitor/cli": "^7.4.4",
+    "@capacitor/core": "^7.4.4",
+    "@capacitor/ios": "^7.4.4",
+    "@readwithrobin/speech-listener": "file:./capacitor-plugins/speech-listener"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}

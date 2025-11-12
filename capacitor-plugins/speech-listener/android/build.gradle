@@ -1,0 +1,30 @@
+// capacitor-plugins/speech-listener/android/build.gradle  (PLUGIN MODULE)
+
+plugins {
+    id 'com.android.library' version '8.7.1'
+    id 'org.jetbrains.kotlin.android' version '2.0.21'
+}
+
+android {
+    namespace "org.readwithrobin.speechlistener"
+    compileSdk 34
+
+    defaultConfig {
+        minSdk 23
+        targetSdk 34
+        consumerProguardFiles 'consumer-rules.pro'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    kotlinOptions {
+        jvmTarget = '17'
+    }
+}
+
+dependencies {
+    implementation "com.capacitorjs:core:5.7.0"
+    implementation "org.jetbrains.kotlin:kotlin-stdlib:1.9.24"
+}

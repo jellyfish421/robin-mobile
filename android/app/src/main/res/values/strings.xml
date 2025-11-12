@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Read With Robin</string>
+    <string name="title_activity_main">Read With Robin</string>
+    <string name="package_name">org.readwithrobin.app</string>
+    <string name="custom_url_scheme">org.readwithrobin.app</string>
+</resources>

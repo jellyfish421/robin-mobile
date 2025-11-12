@@ -1,0 +1,13 @@
+// Top-level build file. Do not declare repositories here when
+// repositoriesMode is FAIL_ON_PROJECT_REPOS in settings.gradle.
+
+// Optional: ensure any pure-Java subprojects target Java 21 bytecode.
+subprojects {
+    plugins.withId('java') {
+        java {
+            toolchain {
+                languageVersion = JavaLanguageVersion.of(21)
+            }
+        }
+    }
+}

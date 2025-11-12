@@ -1,0 +1,17 @@
+{
+  "name": "@readwithrobin/speech-listener",
+  "version": "0.2.0",
+  "description": "Native Android speech recognizer that emits keyword events + plays SFX with hotset preload/lazy-load/LRU",
+  "main": "dist/plugin.cjs.js",
+  "types": "dist/definitions.d.ts",
+  "files": ["dist", "android"],
+  "capacitor": {
+    "android": { "src": "android" }
+  },
+  "scripts": {
+    "build": "tsc --pretty false"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}

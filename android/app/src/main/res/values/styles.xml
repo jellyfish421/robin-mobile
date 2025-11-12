@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App base theme (MaterialComponents so colorPrimary/colorAccent are valid) -->
+    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+
+        <!-- Status/navigation bar legibility (optional) -->
+        <item name="android:statusBarColor">@color/colorPrimaryDark</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+
+        <!-- Default window background -->
+        <item name="android:windowBackground">@color/colorBackground</item>
+    </style>
+
+    <!-- Launch activity theme without action bar/title -->
+    <style name="AppTheme.NoActionBarLaunch" parent="AppTheme">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+
+    <!-- Provide a Theme.SplashScreen symbol so resource linking stops failing.
+         We DON'T rely on androidx.core:splashscreen here to keep it simple. -->
+    <style name="Theme.SplashScreen" parent="AppTheme">
+        <item name="android:windowBackground">@color/colorPrimary</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+
+</resources>
